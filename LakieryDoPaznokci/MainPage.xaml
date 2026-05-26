@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LakieryDoPaznokci.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="15">
+
+            <HorizontalStackLayout
+                HorizontalOptions="End" >
+                
+                <VerticalStackLayout>
+                    <Label
+                        x:Name="CartLabel"
+                        Text="w koszyku: 0szt."/>
+                    <Label
+                        x:Name="TotalAmountLabel"
+                        IsVisible="False"/>
+                </VerticalStackLayout>
+
+                <Image
+                    Source="koszyk.jpg"/>
+
+            </HorizontalStackLayout>
+
+            <StackLayout
+                HorizontalOptions="End"
+                HeightRequest="30">
+                <Label
+                    x:Name="AdLabel"
+                    BackgroundColor="Red"
+                    TextColor="White"
+                    Padding="5,5"
+                    Margin="0,0,50,0"/>
+            </StackLayout>
+
+            <Image
+                x:Name="ProductImage"
+                WidthRequest="400"
+                Margin="5,5"
+                HorizontalOptions="Center"/>
+            <Label
+                x:Name="ProductNameLabel"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"/>
+
+            <Label
+                x:Name="PriceLabel"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                FontSize="20"/>
+
+            <Label
+                x:Name="DecriptionLabel"
+                HorizontalOptions="Center"
+                BackgroundColor="Red"
+                TextColor="White"
+                Margin="5,5"
+                Padding="5,5"/>
+
+            <Button
+                Text="dodaj do koszyka"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                Clicked="AddButton_Clicked"/>
+
+            <HorizontalStackLayout
+                Spacing="40"
+                HorizontalOptions="Center">
+                <Button
+                    Text="poprzedni"
+                    WidthRequest="200"
+                    BackgroundColor="Grey"
+                    TextColor="White"
+                    Clicked="PreviousButton_Clicked"/>
+
+                <Button
+                    Text="następny"
+                    WidthRequest="200"
+                    BackgroundColor="Grey"
+                    TextColor="White"
+                    Clicked="NextButton_Clicked"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
